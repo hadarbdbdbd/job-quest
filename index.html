@@ -92,6 +92,7 @@
   /* place chips */
   #nav{position:fixed;left:0;right:0;top:62px;padding:2px var(--s4);display:flex;gap:var(--s2);overflow-x:auto;scrollbar-width:none;z-index:3}
   #nav::-webkit-scrollbar{display:none}
+  #nav>:first-child{margin-left:auto}#nav>:last-child{margin-right:auto}
   #nav{cursor:grab}#nav.dragging,#nav.dragging .chip{cursor:grabbing}
   .chip{flex:0 0 auto;font-size:var(--t-body);font-weight:var(--w-medium);padding:var(--s2) var(--s3);cursor:pointer}
   .chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent);text-shadow:none}
